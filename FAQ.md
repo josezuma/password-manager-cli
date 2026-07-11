@@ -1,7 +1,10 @@
 # FAQ
 
 ## What is password-manager-cli?
-Local password manager
+Password Manager Cli
 
 ## Dependencies?
 Python stdlib only.
+
+## Author
+Jose Zuma

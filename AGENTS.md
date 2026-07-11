@@ -1,3 +1,3 @@
 # password-manager-cli
 
-Local password manager
+Password Manager Cli
